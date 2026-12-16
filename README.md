@@ -47,6 +47,8 @@ You can also send the same requests from Postman.
 ./mvnw test
 ```
 
+The tests use `MockMvc` to call `GET /hello` and `POST /sayHello` and check their responses, without starting a real server.
+
 ## What I learned
 
 - `@SpringBootApplication` marks the entry point and enables auto-configuration.
